@@ -2,3 +2,4 @@ python_dotenv
 pandas
 ipykernel
 matplotlib
+jupyter-black
